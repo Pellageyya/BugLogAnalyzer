@@ -1,0 +1,14 @@
+D:\Анализатор\Анализатор\bin\Debug\net8.0\Анализатор.exe
+D:\Анализатор\Анализатор\bin\Debug\net8.0\Анализатор.deps.json
+D:\Анализатор\Анализатор\bin\Debug\net8.0\Анализатор.runtimeconfig.json
+D:\Анализатор\Анализатор\bin\Debug\net8.0\Анализатор.dll
+D:\Анализатор\Анализатор\bin\Debug\net8.0\Анализатор.pdb
+D:\Анализатор\Анализатор\obj\Debug\net8.0\Анализатор.GeneratedMSBuildEditorConfig.editorconfig
+D:\Анализатор\Анализатор\obj\Debug\net8.0\Анализатор.AssemblyInfoInputs.cache
+D:\Анализатор\Анализатор\obj\Debug\net8.0\Анализатор.AssemblyInfo.cs
+D:\Анализатор\Анализатор\obj\Debug\net8.0\Анализатор.csproj.CoreCompileInputs.cache
+D:\Анализатор\Анализатор\obj\Debug\net8.0\Анализатор.dll
+D:\Анализатор\Анализатор\obj\Debug\net8.0\refint\Анализатор.dll
+D:\Анализатор\Анализатор\obj\Debug\net8.0\Анализатор.pdb
+D:\Анализатор\Анализатор\obj\Debug\net8.0\Анализатор.genruntimeconfig.cache
+D:\Анализатор\Анализатор\obj\Debug\net8.0\ref\Анализатор.dll
